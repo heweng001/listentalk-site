@@ -21,3 +21,69 @@ article h2{font-size:19px;margin-top:32px}article li{margin:4px 0}
 .note{color:var(--mute);font-size:14px}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:13px;text-align:center}
 footer a{color:var(--mute);margin:0 8px}
+
+/* ---------- 介绍页、下载页 ---------- */
+img{max-width:100%;display:block}
+header a.brand{display:flex;align-items:center;gap:8px}
+header a.brand img{width:28px;height:28px;border-radius:7px}
+.wide{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero2{padding-top:56px;padding-bottom:24px;text-align:center}
+/* 竖排首屏：正文三列从右往左，落款一列在左、下面盖印 */
+.scroll{display:flex;flex-direction:row-reverse;justify-content:center;align-items:flex-start;gap:36px;margin:0 auto}
+.hero2 h1.verse{writing-mode:vertical-rl;font:700 40px/1 "Songti SC","Noto Serif SC",serif;letter-spacing:12px;margin:0}
+/* 列内字距收紧、列与列之间拉开，再加乌丝栏细竖线，一看就是竖着读 */
+.hero2 h1.verse span{display:block;padding:6px 22px;border-left:1px solid var(--line)}
+.hero2 h1.verse span:first-child{border-right:1px solid var(--line)}
+.kuan{display:flex;flex-direction:column;align-items:center;gap:12px;align-self:flex-end;margin-bottom:2px}
+.kuan p{writing-mode:vertical-rl;color:var(--gold);font:17px/1.9 "Songti SC","Noto Serif SC",serif;letter-spacing:6px;margin:0}
+.kuan p span{display:block}
+.hero2 .seal{width:64px;transform:rotate(-4deg)}
+.hero2 .lead{max-width:540px;margin:14px auto 0;color:var(--mute);font-size:14px;letter-spacing:1px}
+.hero2 .actions{margin-top:36px}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.shots{display:flex;gap:18px;justify-content:center;margin:36px 0 8px;overflow-x:auto;padding:4px 4px 16px;scroll-snap-type:x mandatory}
+.shot{flex:0 0 auto;width:220px;border-radius:30px;border:6px solid #1d2a2d;box-shadow:0 12px 32px rgba(0,0,0,.18);overflow:hidden;scroll-snap-align:center;background:#000}
+.shot img{width:100%;height:auto}
+section.block{padding-top:48px;padding-bottom:48px;border-top:1px solid var(--line)}
+section.block h2{font:700 28px/1.35 "Songti SC","Noto Serif SC",serif;margin:0 0 8px;text-align:center}
+section.block .sub{color:var(--mute);text-align:center;margin:0 auto 28px;max-width:560px}
+.feature{display:grid;grid-template-columns:1fr 240px;gap:36px;align-items:center;margin:40px 0}
+.feature.flip{grid-template-columns:240px 1fr}
+.feature.flip .text{order:2}
+.feature h3{font:700 22px "Songti SC","Noto Serif SC",serif;margin:0 0 8px}
+.feature .kicker{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:2px;margin-bottom:6px}
+.feature p{color:var(--mute);margin:0}
+.feature .shot{width:240px;margin:0 auto}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.perk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.perk h3{margin:0 0 6px;font-size:17px}.perk p{margin:0;color:var(--mute);font-size:14px}
+.perk .ico{font-size:22px;margin-bottom:6px}
+.cta{text-align:center;padding-top:56px;padding-bottom:56px}
+.cta h2{font:700 26px "Songti SC","Noto Serif SC",serif;margin:0 0 18px}
+footer .icp{display:block;margin-top:6px}
+/* 下载页 */
+.dl{padding:56px 0 40px;text-align:center}
+.dl .appicon{width:112px;height:112px;border-radius:26px;margin:0 auto 16px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.dl h1{font:700 34px "Songti SC","Noto Serif SC",serif;margin:0;letter-spacing:4px}
+.dl .tag{color:var(--gold);font:17px "Songti SC",serif;margin:8px 0 28px}
+.store{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;border-radius:14px;padding:12px 26px;text-decoration:none;font-weight:600;font-size:17px}
+.store small{display:block;font-size:11px;font-weight:400;opacity:.8}
+.store.off{background:var(--line);color:var(--mute);cursor:default}
+.qr{margin:32px auto 0;width:180px;padding:12px;background:#fff;border-radius:16px;border:1px solid var(--line)}
+.qr p{color:#5d6b6e;font-size:13px;margin:6px 0 0}
+.req{color:var(--mute);font-size:14px;margin-top:28px}
+.wechat-tip{display:none;position:fixed;inset:0 0 auto 0;background:var(--accent);color:#fff;padding:14px 20px;font-size:15px;text-align:right;z-index:10}
+@media(max-width:720px){
+  .hero2 h1.verse{font-size:30px;letter-spacing:9px}
+  .kuan p{font-size:15px;letter-spacing:4px}
+  .hero2 h1.verse span{padding:4px 14px}
+  .scroll{gap:24px}
+  .hero2 .seal{width:54px}
+  .shot{width:180px;border-radius:24px}
+  .shots{justify-content:flex-start}
+  .feature,.feature.flip{grid-template-columns:1fr;gap:20px;text-align:center}
+  .feature.flip .text{order:0}
+  .feature .shot{width:220px}
+  .qr{display:none}
+}
